@@ -10,3 +10,20 @@ Algumas regras para as soluções:
 - Não utilizar IA generativa 🚫
 - Trabalhar ao menos uma hora por dia nos puzzles 🧩
 - Se divirta 😺
+
+
+| Dia | Nome       | Descrição                                                   | Pontos |
+|-----|------------|-------------------------------------------------------------|--------|
+| 1   | Dusty Shed | Encontrar os valores que mais/menos se repetem em uma lista | 🌟🌟   |
+| 2   |            |                                                             |        |
+| 3   |            |                                                             |        |
+| 4   |            |                                                             |        |
+| 5   |            |                                                             |        |
+| 6   |            |                                                             |        |
+| 7   |            |                                                             |        |
+| 8   |            |                                                             |        |
+| 9   |            |                                                             |        |
+| 10  |            |                                                             |        |
+| 11  |            |                                                             |        |
+| 12  |            |                                                             |        |
+
