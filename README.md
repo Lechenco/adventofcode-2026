@@ -9,21 +9,22 @@ Algumas regras para as soluções:
 - Utilizar Go 🚄
 - Não utilizar IA generativa 🚫
 - Trabalhar ao menos uma hora por dia nos puzzles 🧩
+- Fazer, Testar, Refatorar
 - Se divirta 😺
 
 
-| Dia | Nome       | Descrição                                                   | Pontos |
-|-----|------------|-------------------------------------------------------------|--------|
-| 1   | Dusty Shed | Encontrar os valores que mais/menos se repetem em uma lista | 🌟🌟   |
-| 2   |            |                                                             |        |
-| 3   |            |                                                             |        |
-| 4   |            |                                                             |        |
-| 5   |            |                                                             |        |
-| 6   |            |                                                             |        |
-| 7   |            |                                                             |        |
-| 8   |            |                                                             |        |
-| 9   |            |                                                             |        |
-| 10  |            |                                                             |        |
-| 11  |            |                                                             |        |
-| 12  |            |                                                             |        |
+| Dia | Nome                 | Descrição                                                   | Pontos |
+|-----|----------------------|-------------------------------------------------------------|--------|
+| 1   | Dusty Shed           | Encontrar os valores que mais/menos se repetem em uma lista | 🌟🌟   |
+| 2   | Fulminating Famrland | Calcular a distância entre waypoints                        | 🌟🌟   |
+| 3   |                      |                                                             |        |
+| 4   |                      |                                                             |        |
+| 5   |                      |                                                             |        |
+| 6   |                      |                                                             |        |
+| 7   |                      |                                                             |        |
+| 8   |                      |                                                             |        |
+| 9   |                      |                                                             |        |
+| 10  |                      |                                                             |        |
+| 11  |                      |                                                             |        |
+| 12  |                      |                                                             |        |
 
