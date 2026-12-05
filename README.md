@@ -18,7 +18,7 @@ Algumas regras para as soluções:
 | 1   | Dusty Shed           | Encontrar os valores que mais/menos se repetem em uma lista | 🌟🌟   |
 | 2   | Fulminating Famrland | Calcular a distância entre waypoints                        | 🌟🌟   |
 | 3   | Foggy Forest         | Contar quadrados em um mapa                                 | 🌟🌟   |
-| 4   |                      |                                                             |        |
+| 4   | Perilous Pier        | Menor substring possivel que mantenha o padrão              | 🌟🌟     |
 | 5   |                      |                                                             |        |
 | 6   |                      |                                                             |        |
 | 7   |                      |                                                             |        |
