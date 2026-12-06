@@ -18,8 +18,8 @@ Algumas regras para as soluções:
 | 1   | Dusty Shed           | Encontrar os valores que mais/menos se repetem em uma lista | 🌟🌟   |
 | 2   | Fulminating Famrland | Calcular a distância entre waypoints                        | 🌟🌟   |
 | 3   | Foggy Forest         | Contar quadrados em um mapa                                 | 🌟🌟   |
-| 4   | Perilous Pier        | Menor substring possivel que mantenha o padrão              | 🌟🌟     |
-| 5   |                      |                                                             |        |
+| 4   | Perilous Pier        | Menor substring possivel que mantenha o padrão              | 🌟🌟   |
+| 5   | Rhytmic Factory      | Todos os números alcançaveis após 3 operações               | 🌟🌟   |
 | 6   |                      |                                                             |        |
 | 7   |                      |                                                             |        |
 | 8   |                      |                                                             |        |
