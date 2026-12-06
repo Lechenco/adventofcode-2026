@@ -73,5 +73,5 @@ What is the sum of every number reachable in any number of button presses?
 go run main.go -i input.txt -n -1
 
 Result: 38501760
-Execution time: 618.670221ms
+Execution time: 26.876246ms
 ```

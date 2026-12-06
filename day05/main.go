@@ -19,47 +19,82 @@ const (
 	BACKSPACE = "[bksp]"
 )
 
-type Button interface {
-	Press(display int) int
+type Button struct {
+	label ButtonLabel
+	operation func(int) int
+}
+
+func (b Button) Press(display int) int {
+	return b.operation(display)
 }
 
 type ButtonLabel string
 
-func (bl ButtonLabel) Press(display int) int {
+func newButton(bl ButtonLabel ) Button {
 	reAppend := regexp.MustCompile(APPENDS)
 	if app := reAppend.FindStringSubmatch(string(bl)); len(app) > 0 {
 		value, _ := strconv.ParseInt(app[1], 10, 32)
-		return display*10 + int(value)
+		return Button{
+			label: bl,
+			operation: func(display int) int {
+ 				return display*10 + int(value)
+			},
+		}
 	}
 
 	reMultiply := regexp.MustCompile(MULTIPLY)
 	if mul := reMultiply.FindStringSubmatch(string(bl)); len(mul) > 0 {
 		value, _ := strconv.ParseInt(mul[1], 10, 32)
-		return display * int(value)
+		return Button{
+			label: bl,
+			operation: func(display int) int {
+				return display * int(value)
+			},
+		}
 	}
 
 	reDivide := regexp.MustCompile(DIVIDE)
 	if div := reDivide.FindStringSubmatch(string(bl)); len(div) > 0 {
 		value, _ := strconv.ParseInt(div[1], 10, 32)
-		return display / int(value)
+		return Button{
+			label: bl,
+			operation: func(display int) int {
+				return display / int(value)
+			},
+		}
 	}
 
 	reReplace := regexp.MustCompile(REPLACE)
 	if matches := reReplace.FindAllStringSubmatch(string(bl), -1); len(matches) > 0 {
 		a, b := matches[0][1], matches[0][2]
-		result := strings.ReplaceAll(strconv.Itoa(display), a, b)
-		value, _ := strconv.ParseInt(result, 10, 32)
-		return int(value)
+		return Button{
+			label: bl,
+			operation: func(display int) int {
+				result := strings.ReplaceAll(strconv.Itoa(display), a, b)
+				value, _ := strconv.ParseInt(result, 10, 32)
+				return int(value)
+			},
+		}
 	}
 
 	if bl == OCTAL {
-		octalDisplay := strconv.FormatInt(int64(display), 8)
-		value, _ := strconv.ParseInt(octalDisplay, 10, 32)
-		return int(value)
+		return Button{
+			label: bl, 
+			operation: func(display int) int {
+				octalDisplay := strconv.FormatInt(int64(display), 8)
+				value, _ := strconv.ParseInt(octalDisplay, 10, 32)
+				return int(value)
+			},
+		}
 	}
 
 	if bl == BACKSPACE {
-		return display / 10
+		return Button{
+			label: bl,
+			operation: func(display int) int {
+				return display / 10
+			},
+		}
 	}
 	panic(fmt.Sprint("Operação não encontrada", bl))
 }
@@ -75,10 +110,10 @@ func main() {
 
 	start := time.Now()
 
-	labels := getLabels(data)
+	buttons := getButtons(data)
 
 	seen := make(map[int][]Button)
-	pressButtons(seen, labels, *level, *maxDisplay)
+	pressButtons(seen, buttons, *level, *maxDisplay)
 	
 	var result int
 	for k := range seen {
@@ -119,11 +154,11 @@ func pressButtons(seen map[int][]Button, labels []Button, level, maxDisplay int)
 	}
 }
 
-func getLabels(data string) []Button {
+func getButtons(data string) []Button {
 	labels := []Button{}
 
 	for v := range strings.SplitSeq(data, " ") {
-		labels = append(labels, ButtonLabel(v))
+		labels = append(labels, newButton(ButtonLabel(v)))
 	}
 	return labels
 }
