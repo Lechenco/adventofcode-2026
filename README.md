@@ -13,18 +13,18 @@ Algumas regras para as soluções:
 - Se divirta 😺
 
 
-| Dia | Nome                 | Descrição                                                   | Pontos |
-|-----|----------------------|-------------------------------------------------------------|--------|
-| 1   | Dusty Shed           | Encontrar os valores que mais/menos se repetem em uma lista | 🌟🌟   |
-| 2   | Fulminating Famrland | Calcular a distância entre waypoints                        | 🌟🌟   |
-| 3   | Foggy Forest         | Contar quadrados em um mapa                                 | 🌟🌟   |
-| 4   | Perilous Pier        | Menor substring possivel que mantenha o padrão              | 🌟🌟   |
-| 5   | Rhytmic Factory      | Todos os números alcançaveis após 3 operações               | 🌟🌟   |
-| 6   |                      |                                                             |        |
-| 7   |                      |                                                             |        |
-| 8   |                      |                                                             |        |
-| 9   |                      |                                                             |        |
-| 10  |                      |                                                             |        |
-| 11  |                      |                                                             |        |
-| 12  |                      |                                                             |        |
+| Dia | Nome                                      | Descrição                                                   | Pontos |
+|-----|-------------------------------------------|-------------------------------------------------------------|--------|
+| 1   | [Dusty Shed](./day01/README.md)           | Encontrar os valores que mais/menos se repetem em uma lista | 🌟🌟   |
+| 2   | [Fulminating Famrland](./day02/README.md) | Calcular a distância entre waypoints                        | 🌟🌟   |
+| 3   | [Foggy Forest](./day03/README.md)         | Contar quadrados em um mapa                                 | 🌟🌟   |
+| 4   | [Perilous Pier](./day04/README.md)        | Menor substring possivel que mantenha o padrão              | 🌟🌟   |
+| 5   | [Rhytmic Factory](./day05/README.md)      | Todos os números alcançaveis após 3 operações               | 🌟🌟   |
+| 6   |                                           |                                                             |        |
+| 7   |                                           |                                                             |        |
+| 8   |                                           |                                                             |        |
+| 9   |                                           |                                                             |        |
+| 10  |                                           |                                                             |        |
+| 11  |                                           |                                                             |        |
+| 12  |                                           |                                                             |        |
 
