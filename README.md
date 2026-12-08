@@ -20,8 +20,8 @@ Algumas regras para as soluções:
 | 3   | [Foggy Forest](./day03/README.md)         | Contar quadrados em um mapa                                 | 🌟🌟   |
 | 4   | [Perilous Pier](./day04/README.md)        | Menor substring possivel que mantenha o padrão              | 🌟🌟   |
 | 5   | [Rhytmic Factory](./day05/README.md)      | Todos os números alcançaveis após 3 operações               | 🌟🌟   |
-| 6   |                                           |                                                             |        |
-| 7   |                                           |                                                             |        |
+| 6   | [Obscured Airfield](./day06/README.md)    | Encontre o centro de um grid de números                     | 🌟🌟   |
+| 7   | [Lava Flows](./day07/README.md)           | Encontre a posição da pá                                    | 🌟      |
 | 8   |                                           |                                                             |        |
 | 9   |                                           |                                                             |        |
 | 10  |                                           |                                                             |        |
