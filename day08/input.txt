@@ -1,0 +1,3 @@
+Seed: tqwjdmvk
+Password start: 1622
+Password length: 16
